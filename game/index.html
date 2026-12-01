@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terrace of Seasons</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23283f34'/%3E%3Cpath d='M24 38V17M24 27Q5 27 9 10Q27 10 24 27M24 22Q43 22 40 6Q23 6 24 22' fill='%23b9d58a' stroke='%23b9d58a' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #273d32; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" tabindex="0" aria-label="Terrace of Seasons. Four garden terraces. Choose seeds with 1 through 4; W waters, H harvests or shoos aphids, C builds a scarecrow. Click a plot or use arrows and Space. Enter ends a day."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
