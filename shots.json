@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "scene": "Day 4: staggered crops and the watering can", "method": "real browser input from the title screen" },
+  { "name": "2-planting.jpg", "scene": "Day 1: sowing the first terraces", "method": "same continuous playthrough" },
+  { "name": "3-rain.jpg", "scene": "Day 3: rainfall refills soil moisture", "method": "same continuous playthrough" },
+  { "name": "4-harvest.jpg", "scene": "Day 7: summer tomatoes and a full basket", "method": "same continuous playthrough" }
+]
